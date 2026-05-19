@@ -53,6 +53,13 @@
         <button onclick="showMessage()">
             Click Me
         </button>
+	<button onclick="showMessage()">
+         Click Me
+        </button>
+
+        <button onclick="showInfo()">
+         About
+        </button>
     </div>
 
     <script>
